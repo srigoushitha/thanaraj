@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J LAND AGRI-TRADERS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌴 J LAND <span>AGRI-TRADERS</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="cart">🛒 Cart: <span id="cart-count">0</span></div>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>🌿 WELCOME TO J LAND AGRI-TRADERS</h3>
+
+        <h1>Pure Nature,<br>Pure Goodness!</h1>
+
+        <p>
+            Bringing natural products from farm to home.
+            Experience the goodness of traditional oils
+            and healthy natural foods.
+        </p>
+
+        <a href="#products" class="btn">Explore Products</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-img">
+        <img src="images/coconut.jpg" alt="Coconut Farm">
+    </div>
+
+    <div class="about-text">
+        <h2>About Our Company</h2>
+
+        <h3>Nature's Goodness at Your Doorstep 🌱</h3>
+
+        <p>
+            J LAND AGRI-TRADERS is committed to bringing
+            natural agricultural products closer to every home.
+
+            We offer traditional cooking oils, natural food
+            products and coconut-based products.
+        </p>
+
+        <p>
+            Our vision is to connect nature, agriculture
+            and families through quality products.
+        </p>
+
+        <a href="#products" class="btn">Discover Products</a>
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <h2>Our Natural Products</h2>
+
+    <p class="subtitle">
+        Goodness of Nature in Every Product 🌿
+    </p>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="images/coconut-oil.jpg" alt="Coconut Oil">
+            <h3>Coconut Oil</h3>
+            <p>Traditional coconut oil.</p>
+            <button onclick="addToCart('Coconut Oil')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Coconut Oil')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/sesame-oil.jpg" alt="Sesame Oil">
+            <h3>Sesame Oil</h3>
+            <p>Natural sesame oil.</p>
+            <button onclick="addToCart('Sesame Oil')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Sesame Oil')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/groundnut-oil.jpg" alt="Groundnut Oil">
+            <h3>Groundnut Oil</h3>
+            <p>Traditional groundnut oil.</p>
+            <button onclick="addToCart('Groundnut Oil')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Groundnut Oil')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/brown-sugar.jpg" alt="Brown Sugar">
+            <h3>Brown Sugar</h3>
+            <p>Natural brown sugar.</p>
+            <button onclick="addToCart('Brown Sugar')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Brown Sugar')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/coco-chips.jpg" alt="Coco Chips">
+            <h3>Coco Chips</h3>
+            <p>Delicious coconut-based snacks.</p>
+            <button onclick="addToCart('Coco Chips')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Coco Chips')">Order Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/herbal-powder.jpg" alt="Herbal Powder">
+            <h3>Herbal Powders</h3>
+            <p>Curry leaf and drumstick leaf powder.</p>
+            <button onclick="addToCart('Herbal Powders')">Add to Cart</button>
+            <button class="whatsapp-btn" onclick="orderWhatsApp('Herbal Powders')">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- NATURE -->
+
+<section class="nature">
+    <h2>From Our Farm to Your Home 🌴</h2>
+    <p>
+        Inspired by nature, rooted in tradition,
+        delivered with care.
+    </p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <h3>J LAND AGRI-TRADERS</h3>
+
+    <p>🌿 Natural Products | Quality | Farm-to-Home</p>
+
+    <p>📧 Email: yourmail@example.com</p>
+
+    <button class="whatsapp-btn"
+        onclick="orderWhatsApp('General Enquiry')">
+        Contact on WhatsApp
+    </button>
+
+</section>
+
+<footer>
+    <p>© 2026 J LAND AGRI-TRADERS</p>
+    <p>🌴 Bringing Nature Closer to You 🌿</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
